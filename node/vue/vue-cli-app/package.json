@@ -11,15 +11,15 @@
   },
   "dependencies": {
     "core-js": "3.51.0",
-    "vue": "3.5.45"
+    "vue": "3.5.46"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "5.0.9",
     "@vue/cli-plugin-eslint": "5.0.9",
     "@vue/cli-service": "5.0.9",
     "@babel/eslint-parser": "8.1.2",
-    "eslint": "10.14.0",
-    "eslint-plugin-vue": "10.12.1",
+    "eslint": "10.16.0",
+    "eslint-plugin-vue": "10.13.0",
     "vue-cli-plugin-tauri": "1.0.0",
     "vue-template-compiler": "2.7.16"
   },
